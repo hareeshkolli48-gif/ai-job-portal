@@ -1,0 +1,18 @@
+# Root repo ignores
+.DS_Store
+Thumbs.db
+*.log
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/.env
+backend/*.pyc
+
+# Frontend build artifacts and local deps
+ai-job-portal-main/node_modules/
+ai-job-portal-main/build/
+ai-job-portal-main/.env.local
+ai-job-portal-main/.env.development.local
+ai-job-portal-main/.env.test.local
+ai-job-portal-main/.env.production.local
